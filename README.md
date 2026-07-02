@@ -100,8 +100,8 @@ Wildlife-Detection-and-Monitoring-using-SSD/
 ├── LICENSE
 ├── .gitignore
 │
-├── models/
-│   └── best.pt
+├── best.pt
+│
 │
 ├── assets/
 │   ├── dashboard.png
@@ -184,7 +184,7 @@ The application displays:
 
 **Aashritha Raghu Prasad**
 
-Bachelor of Engineering (Electrical and Electronics Engineering)
+Bachelor of Engineering graduate (Electrical and Electronics Engineering)
 
 ---
 
